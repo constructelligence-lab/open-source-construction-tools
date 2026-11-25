@@ -15,6 +15,8 @@ or something abandoned in 2019.
   </picture>
 </p>
 
+Looking specifically for takeoff, estimating or BOQ tools? See the companion list, [awesome construction takeoff and estimating AI](https://github.com/constructelligence-lab/awesome-construction-takeoff-and-estimating-ai).
+
 ## How to read this list
 
 - **Licence and activity are read from the API, not typed by hand.** Both matter more than star counts. A
