@@ -81,7 +81,8 @@ class Canvas:
         self.add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" {attrs}/>')
 
     def card(self, x, y, w, h, r=20, fill=None):
-        self.rect(x, y, w, h, r, fill=fill, stroke=self.t["edge"], shadow=True)
+        # Default cards: soft vertical fill and a gradient hairline (lit top edge in dark mode).
+        self.rect(x, y, w, h, r, fill=fill or "url(#cf)", stroke="url(#ce)", shadow=True)
 
     def dot(self, cx, cy, r, color):
         self.add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{color}"/>')
@@ -123,23 +124,40 @@ class Canvas:
 
     # output -------------------------------------------------------------------------------------------------
     def svg(self) -> str:
-        t = self.t
+        t, dark = self.t, self.name == "dark"
+        # kit v2: layered shadow, gradient card fill and hairline, faint two-colour glow behind everything.
+        a1, a2 = (0.55, 0.6) if dark else (0.075, 0.06)
+        glow = (0.2, 0.12) if dark else (0.07, 0.05)
+        card_top, card_bot = (("#323234", "#28282a") if dark else ("#ffffff", "#fcfcfd"))
+        edge_top, edge_bot = (("#5a5a5e", "#323234") if dark else ("#e3e3e8", "#d6d6dc"))
         head = (
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {self.h}" width="{self.w}" height="{self.h}" role="img" aria-labelledby="t d">'
             f'<title id="t">{esc(self.title)}</title><desc id="d">{esc(self.desc)}</desc>'
             f'<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{t["bg0"]}"/><stop offset="1" stop-color="{t["bg1"]}"/></linearGradient>'
-            f'<filter id="sh" x="-8%" y="-8%" width="116%" height="128%"><feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#000" flood-opacity="{t["shadow"]}"/></filter>'
+            f'<radialGradient id="g1" cx="0.12" cy="0" r="0.75"><stop offset="0" stop-color="{t["blue"]}" stop-opacity="{glow[0]}"/><stop offset="1" stop-color="{t["blue"]}" stop-opacity="0"/></radialGradient>'
+            f'<radialGradient id="g2" cx="0.95" cy="0.05" r="0.6"><stop offset="0" stop-color="{t["purple"]}" stop-opacity="{glow[1]}"/><stop offset="1" stop-color="{t["purple"]}" stop-opacity="0"/></radialGradient>'
+            f'<linearGradient id="cf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{card_top}"/><stop offset="1" stop-color="{card_bot}"/></linearGradient>'
+            f'<linearGradient id="ce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{edge_top}"/><stop offset="1" stop-color="{edge_bot}"/></linearGradient>'
+            f'<filter id="sh" x="-10%" y="-12%" width="120%" height="140%">'
+            f'<feGaussianBlur in="SourceAlpha" stdDeviation="14" result="b1"/><feOffset in="b1" dy="10" result="o1"/>'
+            f'<feComponentTransfer in="o1" result="s1"><feFuncA type="linear" slope="{a1}"/></feComponentTransfer>'
+            f'<feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b2"/><feOffset in="b2" dy="1" result="o2"/>'
+            f'<feComponentTransfer in="o2" result="s2"><feFuncA type="linear" slope="{a2}"/></feComponentTransfer>'
+            f'<feMerge><feMergeNode in="s1"/><feMergeNode in="s2"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
             + "".join(self.defs)
             + "</defs>"
             f'<rect width="{self.w}" height="{self.h}" rx="{self.radius}" fill="url(#bg)"/>'
+            f'<rect width="{self.w}" height="{self.h}" rx="{self.radius}" fill="url(#g1)"/>'
+            f'<rect width="{self.w}" height="{self.h}" rx="{self.radius}" fill="url(#g2)"/>'
             f'<rect x=".5" y=".5" width="{self.w - 1}" height="{self.h - 1}" rx="{self.radius}" fill="none" stroke="{t["edge"]}"/>'
         )
         return head + "".join(self.parts) + "</svg>\n"
 
 
 def header(c: Canvas, title: str, subtitle: str, x=56, y=82, size=40):
-    c.text(x, y, title, size, 700, c.t["text"], spacing=-0.5)
-    c.text(x, y + 34, subtitle, 18, 400, c.t["sub"])
+    # Display type: tight tracking on the title, as Apple sets large headlines.
+    c.text(x, y, title, size, 700, c.t["text"], spacing=round(-size * 0.022, 2))
+    c.text(x, y + 34, subtitle, 18, 400, c.t["sub"], spacing=-0.1)
 
 
 def build(out: Path, name: str, make, *args):

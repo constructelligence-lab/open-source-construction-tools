@@ -11,7 +11,7 @@ or something abandoned in 2019.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/tools-map-dark.svg">
-    <img src="assets/tools-map-light.svg" alt="Open source construction tools by category: 105 projects across 13 categories, with a breakdown of their licences" width="100%">
+    <img src="assets/tools-map-light.svg" alt="Open source construction tools by category: 106 projects across 13 categories, with a breakdown of their licences" width="100%">
   </picture>
 </p>
 
