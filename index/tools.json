@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-07",
-  "generated_at": "2026-12-07T16:53:57+00:00",
+  "generated_at": "2026-12-07T18:16:45+00:00",
   "entries": [
     {
       "name": "IfcOpenShell",
@@ -15,7 +15,7 @@
       "language": "C++",
       "last_commit": "2026-12-07",
       "created": "2015-08-10",
-      "stars": 3029,
+      "stars": 3030,
       "archived": false,
       "description": "Open source IFC library and geometry engine",
       "html_url": "https://github.com/IfcOpenShell/IfcOpenShell"
@@ -249,7 +249,7 @@
       "language": "C++",
       "last_commit": "2026-12-07",
       "created": "2012-09-09",
-      "stars": 36270,
+      "stars": 36273,
       "archived": false,
       "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
       "html_url": "https://github.com/FreeCAD/FreeCAD"
@@ -339,7 +339,7 @@
       "language": "TypeScript",
       "last_commit": "2026-12-07",
       "created": "2023-01-27",
-      "stars": 98329,
+      "stars": 98328,
       "archived": false,
       "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
       "html_url": "https://github.com/Stirling-Tools/Stirling-PDF"
@@ -375,7 +375,7 @@
       "language": "Python",
       "last_commit": "2026-12-03",
       "created": "2020-05-08",
-      "stars": 93937,
+      "stars": 93945,
       "archived": false,
       "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
       "html_url": "https://github.com/PaddlePaddle/PaddleOCR"
@@ -393,7 +393,7 @@
       "language": "Python",
       "last_commit": "2026-12-07",
       "created": "2022-02-12",
-      "stars": 49044,
+      "stars": 49042,
       "archived": false,
       "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
       "html_url": "https://github.com/paperless-ngx/paperless-ngx"
@@ -447,7 +447,7 @@
       "language": "Ruby",
       "last_commit": "2026-12-07",
       "created": "2012-11-28",
-      "stars": 18061,
+      "stars": 18066,
       "archived": false,
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. \u2b50 Star us on GitHub",
       "html_url": "https://github.com/opf/openproject"
@@ -573,7 +573,7 @@
       "language": "Python",
       "last_commit": "2026-12-01",
       "created": "2014-09-25",
-      "stars": 6673,
+      "stars": 6674,
       "archived": false,
       "description": "A command line toolkit to generate maps, point clouds, 3D models and DEMs from drone, balloon or kite images. \ud83d\udcf7",
       "html_url": "https://github.com/OpenDroneMap/ODM"
@@ -627,7 +627,7 @@
       "language": "C++",
       "last_commit": "2026-12-07",
       "created": "2012-11-06",
-      "stars": 4918,
+      "stars": 4919,
       "archived": false,
       "description": "CloudCompare main repository",
       "html_url": "https://github.com/CloudCompare/CloudCompare"
@@ -645,7 +645,7 @@
       "language": "C++",
       "last_commit": "2026-12-02",
       "created": "2016-12-02",
-      "stars": 14301,
+      "stars": 14302,
       "archived": false,
       "description": "Open3D: A Modern Library for 3D Data Processing",
       "html_url": "https://github.com/isl-org/Open3D"
@@ -717,7 +717,7 @@
       "language": "C++",
       "last_commit": "2026-12-07",
       "created": "2011-05-02",
-      "stars": 14956,
+      "stars": 14958,
       "archived": false,
       "description": "QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS)",
       "html_url": "https://github.com/qgis/QGIS"
@@ -1005,7 +1005,7 @@
       "language": "C++",
       "last_commit": "2026-12-06",
       "created": "2014-05-14",
-      "stars": 1136,
+      "stars": 1137,
       "archived": false,
       "description": "Thermophysical properties for the masses",
       "html_url": "https://github.com/CoolProp/CoolProp"
@@ -1091,7 +1091,7 @@
       "language": "Python",
       "last_commit": "2026-12-07",
       "created": "2011-06-08",
-      "stars": 41956,
+      "stars": 41958,
       "archived": false,
       "description": "Free and Open Source Enterprise Resource Planning (ERP)",
       "html_url": "https://github.com/frappe/erpnext"
@@ -1181,7 +1181,7 @@
       "language": "TypeScript",
       "last_commit": "2026-12-07",
       "created": "2022-11-19",
-      "stars": 63858,
+      "stars": 63859,
       "archived": false,
       "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
       "html_url": "https://github.com/makeplane/plane"
@@ -1199,7 +1199,7 @@
       "language": "Go",
       "last_commit": "2026-12-07",
       "created": "2018-11-28",
-      "stars": 6288,
+      "stars": 6289,
       "archived": false,
       "description": "The task manager you actually own.",
       "html_url": "https://github.com/go-vikunja/vikunja"
@@ -1253,7 +1253,7 @@
       "language": "Python",
       "last_commit": "2026-12-07",
       "created": "2015-09-25",
-      "stars": 26386,
+      "stars": 26388,
       "archived": false,
       "description": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
       "html_url": "https://github.com/zulip/zulip"
@@ -1595,7 +1595,7 @@
       "language": "Python",
       "last_commit": "2026-12-07",
       "created": "2024-07-09",
-      "stars": 71581,
+      "stars": 71584,
       "archived": false,
       "description": "Get your documents ready for gen AI",
       "html_url": "https://github.com/docling-project/docling"
@@ -1667,7 +1667,7 @@
       "language": "JavaScript",
       "last_commit": "2026-12-07",
       "created": "2012-03-02",
-      "stars": 16024,
+      "stars": 16025,
       "archived": false,
       "description": "An open-source JavaScript library for world-class 3D globes and maps :earth_americas:",
       "html_url": "https://github.com/CesiumGS/cesium"
@@ -1703,7 +1703,7 @@
       "language": "Python",
       "last_commit": "2026-12-04",
       "created": "2025-03-07",
-      "stars": 37731,
+      "stars": 37737,
       "archived": false,
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "html_url": "https://github.com/ahujasid/mcp-for-blender"
@@ -1865,7 +1865,7 @@
       "language": "JavaScript",
       "last_commit": "2026-12-05",
       "created": "2026-01-22",
-      "stars": 1474,
+      "stars": 1475,
       "archived": false,
       "description": "A free, open-source PDF editor for drawings: markup, measuring to scale, quantities, floor plans, review and CAD import, on Windows, macOS, Linux, Android and the web.",
       "html_url": "https://github.com/OpenAEC-Foundation/open-pdf-studio"
@@ -1911,13 +1911,13 @@
       "kind": "github",
       "url": "https://github.com/constructelligence-lab/construction-agent-skills",
       "category": "Machine learning and datasets",
-      "what_it_does": "43 agent skills for Claude Code, Codex and other agents, from bid go/no-go to RFIs, submittals, pay applications and closeout, each with a worked example; a Claude Code plugin with slash commands",
+      "what_it_does": "46 agent skills for Claude Code, Codex and other agents, from bid go/no-go to RFIs, submittals, pay applications and closeout, each with a worked example; a Claude Code plugin with slash commands",
       "caveat": "Maintained by the authors of this list; skills produce drafts for a named person to review, and the bundled scripts check arithmetic, not prices or code compliance",
       "status": "verified",
       "full_name": "constructelligence-lab/construction-agent-skills",
       "licence": "CC-BY-4.0",
       "language": "Python",
-      "last_commit": "2026-12-06",
+      "last_commit": "2026-12-07",
       "created": "2026-09-25",
       "stars": 28,
       "archived": false,
