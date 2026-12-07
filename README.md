@@ -188,7 +188,7 @@ Detection and segmentation tooling, and the datasets that come with it.
 | [Detectron2](https://github.com/facebookresearch/detectron2) | Detection and segmentation toolkit from Meta AI | Research maintenance cadence; expect to pin versions | Apache-2.0 | Python | 2026-10-27 |
 | [RoadDamageDetector](https://github.com/sekilab/RoadDamageDetector) | Road damage image dataset and detection baselines | One country's roads: treat it as a benchmark, not a trained model for your site | MIT | Jupyter Notebook | 2025-10-23 |
 | [DDC Skills for AI Agents](https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction) | A large collection of AI agent skills for construction tasks such as BIM analysis, estimating and scheduling | Created January 2026; read each skill before relying on its numbers or rules | MIT | Python | 2026-10-19 |
-| [Construction agent skills (Constructelligence)](https://github.com/constructelligence-lab/construction-agent-skills) | 43 agent skills for Claude Code, Codex and other agents, from bid go/no-go to RFIs, submittals, pay applications and closeout, each with a worked example; a Claude Code plugin with slash commands | Maintained by the authors of this list; skills produce drafts for a named person to review, and the bundled scripts check arithmetic, not prices or code compliance | CC-BY-4.0 | Python | 2026-12-06 |
+| [Construction agent skills (Constructelligence)](https://github.com/constructelligence-lab/construction-agent-skills) | 46 agent skills for Claude Code, Codex and other agents, from bid go/no-go to RFIs, submittals, pay applications and closeout, each with a worked example; a Claude Code plugin with slash commands | Maintained by the authors of this list; skills produce drafts for a named person to review, and the bundled scripts check arithmetic, not prices or code compliance | CC-BY-4.0 | Python | 2026-12-06 |
 
 ### Cost accounting and ERP
 
@@ -318,7 +318,7 @@ Open construction resources from the same team, all maintained alongside this on
 | [Construction reference data](https://github.com/constructelligence-lab/construction-data) | Cost codes, units, waste factors, pay units, trade sequence, glossary and metric formulas in CSV. |
 | [Construction reference MCP server](https://github.com/constructelligence-lab/construction-mcp) | An offline MCP server that gives AI assistants construction reference data and calculators. |
 | [Construction prompts](https://github.com/constructelligence-lab/construction-prompts) | 28 prompts for ChatGPT, Claude and Gemini, from bid go/no-go to notice letters. |
-| [Construction agent skills](https://github.com/constructelligence-lab/construction-agent-skills) | 43 installable agent skills for Claude Code, Codex and any agent that reads SKILL.md, each with a worked example. |
+| [Construction agent skills](https://github.com/constructelligence-lab/construction-agent-skills) | 46 installable agent skills for Claude Code, Codex and any agent that reads SKILL.md, each with a worked example. |
 | [Revit MCP server](https://github.com/constructelligence-lab/revit-mcp) | Connect Autodesk Revit to Claude, Cursor and any MCP client: read the model, render photoreal pictures with Blender, export PDF/IFC/glTF. Read-only until you allow writes. |
 
 <!-- end:family -->
