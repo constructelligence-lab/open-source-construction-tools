@@ -72,7 +72,7 @@ def token() -> str | None:
     return None
 
 
-def api(path: str, auth: str | None) -> tuple[int, dict]:
+def _api_once(path: str, auth: str | None) -> tuple[int, dict]:
     request = urllib.request.Request(
         f"https://api.github.com{path}",
         headers={
@@ -93,6 +93,18 @@ def api(path: str, auth: str | None) -> tuple[int, dict]:
         return exc.code, detail
     except urllib.error.URLError as exc:
         return 0, {"message": str(exc)}
+
+
+def api(path: str, auth: str | None) -> tuple[int, dict]:
+    """GitHub API call that retries transient failures (5xx, network), so an outage never drops a listed project."""
+    import time
+
+    for attempt in range(5):
+        status, body = _api_once(path, auth)
+        if status not in (0, 500, 502, 503, 504):
+            return status, body
+        time.sleep(2 ** attempt)
+    return status, body
 
 
 def slug_of(url: str) -> str:
